@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friends SMP</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#050b08;color:white;font-family:Arial,sans-serif}
+header{padding:25px 8%;display:flex;justify-content:space-between;background:#08120b;border-bottom:1px solid #203328}
+.logo{font-weight:bold;letter-spacing:2px;color:white;text-decoration:none}
+.logo span,h1 span,h2 span{color:#42ff91}
+nav a{color:#aaa;text-decoration:none;margin-left:20px;font-size:13px}
+.hero{text-align:center;padding:150px 20px 100px;background:linear-gradient(#07140bd9,#050b08),url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80') center/cover}
+.tag{color:#42ff91;letter-spacing:3px;font-size:11px}
+h1{font-size:clamp(40px,8vw,85px);margin:30px 0;line-height:1.15}
+p{color:#a5b4a9;line-height:1.8}
+.hero p{max-width:600px;margin:20px auto}
+.btn{display:inline-block;background:#42ff91;color:#061009;padding:15px 25px;text-decoration:none;border-radius:6px;font-weight:bold;margin:10px 5px;border:0;cursor:pointer}
+.dark{background:#101b13;color:white;border:1px solid #294734}
+.ip{margin:40px auto;padding:25px;background:#101b13;border:1px solid #24402e;border-radius:10px;max-width:430px;color:#42ff91;overflow-wrap:anywhere}
+section{padding:90px 8%}
+h2{text-align:center;font-size:32px;margin-bottom:15px}
+.subtitle{text-align:center;margin-bottom:40px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#0d1710;border:1px solid #203328;padding:30px;border-radius:12px;color:white;text-decoration:none;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#42ff91}
+.icon{font-size:30px;color:#42ff91;margin-bottom:20px}
+.card h3{margin-bottom:15px}
+.card p{font-size:14px}
+.more{color:#42ff91;display:block;margin-top:20px;font-size:12px}
+.rules{max-width:750px;margin:auto}
+.rule{padding:20px;border:1px solid #203328;margin:12px 0;border-radius:8px;color:#b4c0b7}
+.rule b{color:#42ff91;margin-right:15px}
+.join{text-align:center;background:#0b160e}
+footer{text-align:center;padding:35px;color:#829087;border-top:1px solid #203328}
+@media(max-width:700px){.cards{grid-template-columns:1fr}nav a{margin-left:8px;font-size:11px}section{padding:65px 6%}}
+</style>
+</head>
+<body>
+
+<header>
+<a class="logo" href="index.html">FRIENDS<span>SMP</span></a>
+<nav>
+<a href="#features">Features</a>
+<a href="#rules">Rules</a>
+<a href="#join">Join</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="tag">COMMUNITY / SURVIVAL / ADVENTURE</div>
+<h1>YOUR WORLD.<br><span>YOUR LEGACY.</span></h1>
+<p>Enter Friends SMP - a world where every block, every adventure and every alliance becomes a part of your story.</p>
+<a class="btn" href="#join">EXPLORE THE SERVER</a>
+<a class="btn dark" href="#features">DISCOVER MORE</a>
+<div class="ip">
+SERVER ADDRESS<br><br>
+play-freinds-fun.mcsh.gg<br><br>
+<button class="btn" onclick="copyIP()">COPY ADDRESS</button>
+</div>
+</div>
+
+<section id="features">
+<h2>WHY <span>FRIENDS SMP?</span></h2>
+<p class="subtitle">More than a server. It's an adventure.</p>
+<div class="cards">
+
+<a class="card" href="explore.html">
+<div class="icon">01</div>
+<h3>Explore Everything</h3>
+<p>Discover new lands, hidden treasures and unexplored territories.</p>
+<span class="more">EXPLORE WORLD ?</span>
+</a>
+
+<a class="card" href="adventures.html">
+<div class="icon">02</div>
+<h3>Epic Adventures</h3>
+<p>Take on challenges, build alliances and create unforgettable memories.</p>
+<span class="more">START ADVENTURE ?</span>
+</a>
+
+<a class="card" href="legacy.html">
+<div class="icon">03</div>
+<h3>Build Your Legacy</h3>
+<p>Create incredible builds and establish your place in our community.</p>
+<span class="more">BUILD YOUR LEGACY ?</span>
+</a>
+
+</div>
+</section>
+
+<section id="rules">
+<h2>SERVER <span>RULES</span></h2>
+<p class="subtitle">Respect the world. Respect the players.</p>
+<div class="rules">
+<div class="rule"><b>01</b>No hacking or cheating.</div>
+<div class="rule"><b>02</b>Respect every community member.</div>
+<div class="rule"><b>03</b>No griefing or stealing without permission.</div>
+<div class="rule"><b>04</b>Keep chat friendly.</div>
+<div class="rule"><b>05</b>Follow staff instructions.</div>
+</div>
+</section>
+
+<section class="join" id="join">
+<h2>READY TO <span>BEGIN?</span></h2>
+<p>Your next adventure is waiting.</p>
+<button class="btn" onclick="copyIP()">COPY SERVER ADDRESS</button>
+<a class="btn dark" href=https://discord.gg/ec5PU5VtB">COMMUNITY DISCORD</a>
+</section>
+
+<footer>FRIENDS SMP - Built for the community.</footer>
+
+<script>
+function copyIP(){
+var ip="play-freinds-fun.mcsh.gg";
+prompt("Copy your server address:",ip);
+}
+</script>
+</body>
+</html>
